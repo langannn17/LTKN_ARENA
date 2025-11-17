@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng ký học - Arena Multimedia</title>
+  <link rel="stylesheet" href="CSS/style.css">
+  <style>
+    body {
+      font-family: "Arial", sans-serif;
+      background-color: #f8f8f8;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #fff;
+      border-bottom: 1px solid #ddd;
+      padding: 10px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header .logo img {
+      height: 50px;
+    }
+
+    header .menu a {
+      text-decoration: none;
+      margin: 0 12px;
+      color: #333;
+      font-weight: 600;
+    }
+
+    .register-section {
+      max-width: 600px;
+      background: #fff;
+      margin: 60px auto;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .register-section h1 {
+      text-align: center;
+      color: #111;
+      font-size: 26px;
+      margin-bottom: 20px;
+    }
+
+    form label {
+      font-weight: bold;
+      display: block;
+      margin-top: 20px;
+      margin-bottom: 6px;
+      color: #333;
+    }
+
+    form input, form select, form textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 15px;
+    }
+
+    form textarea {
+      resize: none;
+    }
+
+    form button {
+      margin-top: 25px;
+      width: 100%;
+      padding: 12px;
+      background: #000;
+      color: #fff;
+      font-size: 16px;
+      font-weight: bold;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    form button:hover {
+      background: #ffcc00;
+      color: #000;
+    }
+
+    .note {
+      text-align: center;
+      font-size: 14px;
+      color: #777;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+
+   <!-- ===== HEADER ===== -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="images/arena-logo.png" alt="Arena Multimedia Logo">
+      <p class="logo-subtext">www.arena-multimedia.vn</p>
+    </div>
+
+    <nav class="menu">
+  <a href="gioi-thieu.html">Giới thiệu</a>
+  
+  <div class="dropdown">
+    <a href="dao-tao.html" class="dropbtn">Đào tạo ▾</a>
+    <div class="dropdown-content">
+      <a href="gdim.html">Graphic Design & Interactive Media (GDIM)</a>
+      <a href="avg.html">Animation, VFX & Game (AVG)</a>
+    </div>
+  </div>
+
+  <a href="tuyen-sinh.html">Tuyển sinh</a>
+  <a href="hoc-vien.html">Học viên</a>
+  <a href="tin-tuc.html">Tin tức</a>
+  <a href="viec-lam.html">Việc làm</a>
+  <a href="ho-tro.html">Hỗ trợ</a>
+</nav>
+
+     <div class="cta">
+    <a href="dang-ky.html" class="btn-register" target="_blank">ĐĂNG KÝ →</a>
+  </div>
+  </header>
+
+  <section class="register-section">
+    <h1>Đăng ký học tại Arena Multimedia</h1>
+    <form action="#" method="post">
+      <label for="fullname">Họ và tên</label>
+      <input type="text" id="fullname" name="fullname" placeholder="Nhập họ và tên của bạn" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Nhập email của bạn" required>
+
+      <label for="phone">Số điện thoại</label>
+      <input type="tel" id="phone" name="phone" placeholder="Nhập số điện thoại" required>
+
+      <label for="course">Chọn chương trình học</label>
+      <select id="course" name="course" required>
+        <option value="">-- Chọn chương trình --</option>
+        <option value="GDIM">Graphic Design & Interactive Media (GDIM)</option>
+        <option value="AVG">Animation, VFX & Gaming (AVG)</option>
+      </select>
+
+      <label for="message">Ghi chú (nếu có)</label>
+      <textarea id="message" name="message" rows="4" placeholder="Bạn có muốn chia sẻ điều gì thêm không?"></textarea>
+
+      <button type="submit">GỬI ĐĂNG KÝ</button>
+    </form>
+    <p class="note">Sau khi gửi đăng ký, đội ngũ Arena sẽ liên hệ với bạn trong vòng 24h.</p>
+  </section>
+
+</body>
+</html>

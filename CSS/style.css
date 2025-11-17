@@ -1,0 +1,613 @@
+/* ======= HEADER ======= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+  padding: 15px 60px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* logo */
+.logo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.logo img {
+  width: 130px; /* chỉnh theo kích thước logo của bà */
+  height: auto;
+}
+
+.logo-subtext {
+  font-size: 0.75rem;
+  color: #666;
+  margin-top: 4px;
+}
+
+/* menu */
+.menu {
+  display: flex;
+  gap: 35px;
+}
+
+.menu a {
+  text-decoration: none;
+  font-weight: 500;
+  color: #111;
+  transition: color 0.3s ease;
+}
+
+.menu a:hover {
+  color: #FEE600; /* màu đỏ Arena */
+}
+
+/* nút đăng ký */
+.btn-register {
+  background-color: #000;
+  color: #fff;
+  font-weight: 600;
+  padding: 10px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.btn-register:hover {
+  background-color: #FEE600;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fafafa;
+  color: #333;
+  text-align: center;
+  padding: 50px;
+}
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+footer {
+  background-color: #FEE600; /* nền vàng ARENA */
+  padding: 60px 100px;
+  color: #333;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between; /* căn đều 3 cột */
+  gap: 40px;
+  flex-wrap: wrap; /* tự xuống hàng nếu nhỏ màn hình */
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 250px;
+}
+
+.footer-column h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.footer-column p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #555;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 0.85rem;
+  margin-top: 40px;
+  color: #777;
+  border-top: 1px solid #ddd;
+  padding-top: 20px;
+}
+/* ========== CARD SECTION ========== */
+.info-section {
+  background-color: #FEE600;
+  padding: 80px 100px;
+  width: 100%;
+}
+
+.info-container {
+  display: flex;
+  justify-content: space-evenly; /* dàn đều cả hai bên */
+  align-items: stretch;
+  gap: 30px;
+  width: 100%;
+  flex-wrap: nowrap;
+}
+
+
+.info-card {
+  background-color: #fff;
+  flex: 1 1 0; /* chia đều 3 cột */
+  min-width: 0; /* tránh tràn layout */
+  padding: 40px 25px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  height: 100%; /* cao bằng nhau */
+  margin-bottom: 15px; /* hoặc 20px nếu muốn rộng hơn */
+}
+
+
+.info-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+}
+
+.info-card h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.info-card p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #555;
+}
+.info-title {
+  text-align: center;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 40px; /* khoảng cách giữa tiêu đề và 3 ô */
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.menu a.active {
+  color: #c41e1e;
+  font-weight: 600;
+  border-bottom: 2px solid #c41e1e;
+  padding-bottom: 4px;
+}
+.gioithieu-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.intro-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 80px;
+  gap: 40px;
+}
+
+.intro-section img {
+  width: 50%;
+  border-radius: 12px;
+}
+
+.text-content {
+  width: 50%;
+}
+
+.text-content h2 {
+  font-size: 28px;
+  margin-bottom: 16px;
+  color: #333;
+}
+
+.text-content p {
+  line-height: 1.7;
+  color: #555;
+}
+
+/* So le layout cho đẹp */
+.intro-section:nth-child(even) {
+  flex-direction: row-reverse;
+}
+/* Hero section */
+.hero {
+  position: relative;
+  text-align: center;
+  color: white;
+}
+
+.hero-img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  filter: brightness(70%);
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.hero-text h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #333;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.btn:hover {
+  background-color: #555;
+}
+
+/* Intro section */
+.intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 10%;
+  gap: 40px;
+}
+
+.intro-text {
+  width: 50%;
+}
+
+.intro-img {
+  width: 45%;
+  border-radius: 12px;
+}
+
+/* Courses section */
+.courses {
+  text-align: center;
+  padding: 60px 10%;
+  background-color: #f9f9f9;
+}
+
+.course-list {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+  gap: 30px;
+}
+
+.course-card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  width: 30%;
+}
+
+.course-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+/* ==========================
+   BANNER PHẦN ĐÀO TẠO
+========================== */
+.training-banner {
+  position: relative;
+  text-align: center;
+  color: white;
+  margin-bottom: 60px;
+}
+
+.training-banner img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  filter: brightness(65%);
+}
+
+.banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.banner-text h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.banner-text p {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+/* ==========================
+   CÁC CHƯƠNG TRÌNH
+========================== */
+.program {
+  margin: 60px auto;
+  width: 80%;
+}
+
+.program-banner {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.program-banner img {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.overlay-text {
+  position: absolute;
+  bottom: 30px;
+  left: 40px;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 20px 30px;
+  border-radius: 8px;
+}
+
+.overlay-text h2 {
+  font-size: 26px;
+  margin-bottom: 6px;
+}
+
+.overlay-text p {
+  font-size: 18px;
+}
+
+.program-content {
+  background-color: #f8f8f8;
+  padding: 25px;
+  border-radius: 12px;
+  line-height: 1.6;
+}
+.hero {
+  position: relative;
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.hero-img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.5);
+}
+
+.hero-text h1 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+}
+
+.admission-info {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px 60px;
+}
+
+.info-block {
+  margin-bottom: 40px;
+  border-left: 4px solid #FFD54F;
+  padding-left: 20px;
+}
+
+.info-block h2 {
+  color: #e49b0f;
+  margin-bottom: 10px;
+}
+
+.info-block p {
+  line-height: 1.6;
+  color: #333;
+}
+/* ======= DROPDOWN MENU ======= */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropbtn {
+  text-decoration: none;
+  font-weight: 500;
+  color: #111;
+  padding: 0 10px;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: white;
+  min-width: 240px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-radius: 6px;
+  z-index: 10;
+}
+
+.dropdown-content a {
+  color: #111;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  transition: background 0.3s ease;
+}
+
+.dropdown-content a:hover {
+  background-color: #fce94f;
+  color: #000;
+  font-weight: 600;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+.dropdown:hover .dropbtn {
+  color: #FEE600;
+}
+/* ==== GDIM PAGE ==== */
+.gdim-container {
+  text-align: center;
+  padding: 80px 10%;
+}
+.gdim-banner {
+  margin-top: 25px;
+  margin-bottom: 25px; /* đẩy banner xuống */
+}
+
+.gdim-header .subtitle {
+  font-size: 16px;
+  letter-spacing: 2px;
+  color: #555;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.gdim-header .title {
+  font-size: 36px;
+  font-weight: 700;
+  margin: 5px 0;
+  color: #000;
+}
+
+.gdim-banner img {
+  width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 0; 
+  display: block;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.gdim-content p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #333;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: justify;
+}
+.program-title {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.program-title h2 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.info-boxes {
+  display: flex;
+  justify-content: center;
+  gap: 20px; /* khoảng cách giữa hai ô */
+}
+
+.info-box {
+  background-color: #FFD84D; /* vàng tươi nhẹ */
+  color: #000;
+  padding: 8px 18px;
+  border-radius: 10px; /* bo góc */
+  font-size: 16px;
+  font-weight: 500;
+}
+/* ==== AVG PAGE ==== */
+.avg-container {
+  text-align: center;
+  padding: 80px 10%;
+}
+.avg-banner {
+  margin-top: 25px;
+  margin-bottom: 25px; /* đẩy banner xuống */
+}
+
+.avg-header .subtitle {
+  font-size: 16px;
+  letter-spacing: 2px;
+  color: #555;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.avg-header .title {
+  font-size: 36px;
+  font-weight: 700;
+  margin: 5px 0;
+  color: #000;
+}
+
+.avg-banner img {
+  width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 0; 
+  display: block;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.avg-content p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #333;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: justify;
+}
+.program-title {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.program-title h2 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.info-boxes {
+  display: flex;
+  justify-content: center;
+  gap: 20px; /* khoảng cách giữa hai ô */
+}
+
+.info-box {
+  background-color: #FFD84D; /* vàng tươi nhẹ */
+  color: #000;
+  padding: 8px 18px;
+  border-radius: 10px; /* bo góc */
+  font-size: 16px;
+  font-weight: 500;
+}
+
+
+
